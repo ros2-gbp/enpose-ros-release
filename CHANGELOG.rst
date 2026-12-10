@@ -2,6 +2,11 @@
 Changelog for package enpose_tracking
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+0.3.0 (2026-12-10)
+------------------
+* Updated Enpose API to 0.3.0
+* Contributors: Konstantin Schauwecker
+
 0.2.1 (2026-09-25)
 ------------------
 * Minor build fix for build server
