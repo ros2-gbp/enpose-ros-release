@@ -1,3 +1,26 @@
+## enpose_tracking (rolling) - 0.3.0-1
+
+The packages in the `enpose_tracking` repository were released into the `rolling` distro by running `/usr/bin/bloom-release --rosdistro rolling --override-release-repository-push-url git@github.com:ros2-gbp/enpose-ros-release.git enpose_tracking` on `Thu, 10 Dec 2026 15:04:32 -0000`
+
+The `enpose_tracking` package was released.
+
+Version of package(s) in repository `enpose_tracking`:
+
+- upstream repository: https://github.com/enpose-tech/enpose-ros.git
+- release repository: https://github.com/ros2-gbp/enpose-ros-release.git
+- rosdistro version: `0.2.1-1`
+- old version: `0.2.1-1`
+- new version: `0.3.0-1`
+
+Versions of tools used:
+
+- bloom version: `0.14.4`
+- catkin_pkg version: `1.1.1`
+- rosdep version: `0.27.0`
+- rosdistro version: `1.1.0`
+- vcstools version: `0.1.42`
+
+
 ## enpose_tracking (rolling) - 0.2.1-1
 
 The packages in the `enpose_tracking` repository were released into the `rolling` distro by running `/usr/bin/bloom-release --rosdistro rolling --override-release-repository-url https://github.com/ros2-gbp/enpose-ros-release.git enpose_tracking` on `Wed, 14 Oct 2026 15:53:47 -0000`
