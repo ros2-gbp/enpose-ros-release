@@ -25,7 +25,7 @@ set(FETCHCONTENT_FULLY_DISCONNECTED OFF CACHE BOOL "" FORCE)
 include(FetchContent)
 FetchContent_Declare(enpose_api
   GIT_REPOSITORY https://github.com/enpose-tech/enpose-api
-  GIT_TAG 0.2.0)
+  GIT_TAG 0.3.0)
 FetchContent_MakeAvailable(enpose_api)
 
 add_executable(enpose_node src/enpose_node.cpp)
